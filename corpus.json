@@ -1,0 +1,1660 @@
+[
+[
+"doodh 60 aur butter 200 de do",
+[
+"sale milk 1 60",
+"sale butter 1 200"
+]
+],
+[
+"abhi nhi chahiye",
+[]
+],
+[
+"milk abhi nahi chahiye",
+[]
+],
+[
+"अभी नहीं चाहिए दूध",
+[]
+],
+[
+"दूध अभी नहीं चाहिए",
+[]
+],
+[
+"abhi nahi",
+[]
+],
+[
+"hello how are you",
+[]
+],
+[
+"brown bread nahi hai",
+[
+"missed brown_bread"
+]
+],
+[
+"ब्राउन ब्रेड नहीं है",
+[
+"missed brown_bread"
+]
+],
+[
+"customer ne brown bread maanga",
+[
+"missed brown_bread"
+]
+],
+[
+"brown bread chahiye",
+[
+"missed brown_bread"
+]
+],
+[
+"milk abhi nahi hai",
+[
+"missed milk"
+]
+],
+[
+"sugar khatam",
+[
+"missed sugar"
+]
+],
+[
+"no milk today",
+[
+"missed milk"
+]
+],
+[
+"milk is finished",
+[
+"missed milk"
+]
+],
+[
+"brown bread nahi hai but bread hai",
+[
+"missed brown_bread"
+]
+],
+[
+"ramesh ne dhai sau udhaar liya",
+[
+"udhaar Ramesh 250"
+]
+],
+[
+"mohan ko 150 udhaar",
+[
+"udhaar Mohan 150"
+]
+],
+[
+"ramesh ne 50 chukaye",
+[
+"settle Ramesh 50"
+]
+],
+[
+"mohan ne 100 chukaye",
+[
+"settle Mohan 100"
+]
+],
+[
+"ek packet doodh 30",
+[
+"sale milk 1 30"
+]
+],
+[
+"2 doodh de do",
+[
+"sale milk 2 60"
+]
+],
+[
+"2 milk 1 curd",
+[
+"sale milk 2 60",
+"sale curd 1 ?"
+]
+],
+[
+"pachpan rupaye ka atta",
+[
+"sale aata 1 55"
+]
+],
+[
+"do sau rupaye ka atta",
+[
+"sale aata 1 200"
+]
+],
+[
+"saadhe teen sau udhaar suresh ko",
+[
+"udhaar Suresh 350"
+]
+],
+[
+"ramesh ko 2 doodh udhaar",
+[
+"udhaar Ramesh 60"
+]
+],
+[
+"galti hua undo",
+[
+"undo"
+]
+],
+[
+"dhai kilo chini 45 per kilo",
+[
+"sale sugar 2.5 112.5"
+]
+],
+[
+"3 doodh 30 ka aur ek bread 40 rupaye",
+[
+"sale milk 3 90",
+"sale bread 1 40"
+]
+],
+[
+"both bread and butter costs 100 rupees",
+[
+"sale breadx1+butterx1 100"
+]
+],
+[
+"bread aur butter dono 100 ke",
+[
+"sale breadx1+butterx1 100"
+]
+],
+[
+"doodh aur bread 100",
+[
+"sale milkx1+breadx1 100"
+]
+],
+[
+"2 milk and 3 bread total 200",
+[
+"sale milkx2+breadx3 200"
+]
+],
+[
+"customer took 2 packets of milk for 60 rupees",
+[
+"sale milk 2 60"
+]
+],
+[
+"sold one bread for forty five rupees",
+[
+"sale bread 1 45"
+]
+],
+[
+"ramesh paid 200 and took 3 milk",
+[
+"settle Ramesh 200",
+"sale milk 3 90"
+]
+],
+[
+"milk 30 actually 35",
+[
+"sale milk 1 35"
+]
+],
+[
+"bread, butter and curd 150 total",
+[
+"sale breadx1+butterx1+curdx1 150"
+]
+],
+[
+"ramesh ko bread aur butter 100 udhaar",
+[
+"udhaar Ramesh 100"
+]
+],
+[
+"gave suresh 2 milk on credit 60",
+[
+"udhaar Suresh 60"
+]
+],
+[
+"teen packet doodh aur do bread sab milakar 180",
+[
+"sale milkx3+breadx2 180"
+]
+],
+[
+"ramesh ne 3 doodh aur 1 dahi liya 120 hue 50 diye baaki udhaar",
+[
+"sale milkx3+curdx1 120",
+"udhaar Ramesh 70"
+]
+],
+[
+"I sold milk 30 and curd 25",
+[
+"sale milk 1 30",
+"sale curd 1 25"
+]
+],
+[
+"doodh 60, abhi nahi chahiye",
+[
+"sale milk 1 60"
+]
+],
+[
+"bread nahi chahiye butter 100",
+[
+"sale butter 1 100"
+]
+],
+[
+"milk 2 packet 60 rupees",
+[
+"sale milk 2 60"
+]
+],
+[
+"aadha kilo paneer 120",
+[
+"sale paneer 0.5 120"
+]
+],
+[
+"ek bread aur do butter chahiye",
+[
+"sale bread 1 40",
+"sale butter 2 ?"
+]
+],
+[
+"10 biscuit 100 rupaye",
+[
+"sale biscuit 10 100"
+]
+],
+[
+"2 packet doodh , 1 packet doodh 50 rupees",
+[
+"sale milk 2 100",
+"sale milk 1 50"
+]
+],
+[
+"3 milk, 1 milk 40 rupees",
+[
+"sale milk 3 120",
+"sale milk 1 40"
+]
+],
+[
+"aadha kilo chini dedo, 25 rupees ki",
+[
+"sale sugar 0.5 25"
+],
+{
+"sugar": 25
+}
+],
+[
+"aadha kilo chini 25 rupees ki dedo",
+[
+"sale sugar 0.5 25"
+],
+{
+"sugar": 25
+}
+],
+[
+"aadha kilo chini 50 rupees kilo",
+[
+"sale sugar 0.5 25"
+]
+],
+[
+"ek kilo aata 40 rupaye kilo",
+[
+"sale aata 1 40"
+]
+],
+[
+"teen kilo aata 120 rupaye ka",
+[
+"sale aata 3 120"
+]
+],
+[
+"do kilo chawal 50 rupaye kilo ke hisaab se",
+[
+"sale rice 2 100"
+]
+],
+[
+"sharma ji ko 2 doodh 1 dahi udhaar likh do",
+[
+"udhaar Sharma 85"
+],
+{
+"curd": 25
+}
+],
+[
+"sharma ji ko 2 doodh 1 dahi udhaar likh do",
+[
+"udhaar Sharma ?"
+]
+],
+[
+"he took 2 milk on credit",
+[
+"udhaar Customer 60"
+]
+],
+[
+"two packets of milk and one bread please",
+[
+"sale milk 2 60",
+"sale bread 1 40"
+]
+],
+[
+"ek packet doodh aur ek bread nikal do",
+[
+"sale milk 1 30",
+"sale bread 1 40"
+]
+],
+[
+"3 customers asked for brown bread",
+[
+"missed brown_bread",
+"missed brown_bread",
+"missed brown_bread"
+]
+],
+[
+"customer ko do packet doodh dena tha par nahi tha",
+[
+"missed milk"
+]
+],
+[
+"pachas rupaye ka doodh aur das rupaye ki chai",
+[
+"sale milk 1 50",
+"sale tea 1 10"
+]
+],
+[
+"2 doodh dedo 60 rupaye",
+[
+"sale milk 2 60"
+]
+],
+[
+"do sau pachas rupaye ka tel",
+[
+"sale oil 1 250"
+]
+],
+[
+"saadhe teen sau ka ghee",
+[
+"sale ghee 1 350"
+]
+],
+[
+"Ramesh ne 3 doodh 1 dahi liya 120 hue 50 diye baaki udhaar",
+[
+"sale milkx3+curdx1 120",
+"udhaar Ramesh 70"
+]
+],
+[
+"bhaiya , han doodh kitna diye , ek packet 60 rupay ka hai , bhiaya 2 packet dedo",
+[
+"sale milk 2 120"
+]
+],
+[
+"bhaiya , bread , doodh aur butter hai ? doodh hai , bread aur butter nhi hai , doodh kitne ka hai? doodh 60 rupees ka hai ek packet , ek packet dedo fir.",
+[
+"missed bread",
+"missed butter",
+"sale milk 1 60"
+]
+],
+[
+"doodh kitne ka hai, 30 ka hai, 2 packet dedo",
+[
+"sale milk 2 60"
+]
+],
+[
+"bread 45 ka hai ek dedo",
+[
+"sale bread 1 45"
+]
+],
+[
+"paneer 80 rupees ka hai, aadha kilo dedo",
+[
+"sale paneer 0.5 40"
+]
+],
+[
+"दूध कितने का है, 60 रुपये का है, 2 पैकेट दे दो",
+[
+"sale milk 2 120"
+]
+],
+[
+"ek packet doodh 60 rupay ka hai bhaiya 2 packet dedo",
+[
+"sale milk 2 120"
+]
+],
+[
+"chai patti 10 rupaye ki hai, 5 dedo",
+[
+"sale tea 5 50"
+]
+],
+[
+"maggi kitne ki hai? 14 ki. 3 dena",
+[
+"sale maggi 3 42"
+]
+],
+[
+"bread aur butter nahi hai",
+[
+"missed bread",
+"missed butter"
+]
+],
+[
+"doodh, dahi aur paneer khatam",
+[
+"missed milk",
+"missed curd",
+"missed paneer"
+]
+],
+[
+"bread butter nahi hai doodh hai",
+[
+"missed bread",
+"missed butter"
+]
+],
+[
+"milk nahi hai bread hai",
+[
+"missed milk"
+]
+],
+[
+"customer ne brown bread aur butter maanga",
+[
+"missed brown_bread",
+"missed butter"
+]
+],
+[
+"do log doodh maang rahe the par nahi tha",
+[
+"missed milk",
+"missed milk"
+]
+],
+[
+"we don't have brown bread",
+[
+"missed brown_bread"
+]
+],
+[
+"no brown bread today",
+[
+"missed brown_bread"
+]
+],
+[
+"brown bread khatam ho gaya hai",
+[
+"missed brown_bread"
+]
+],
+[
+"ब्राउन ब्रेड और बटर नहीं है",
+[
+"missed brown_bread",
+"missed butter"
+]
+],
+[
+"bread nahi hai, butter 100",
+[
+"missed bread",
+"sale butter 1 100"
+]
+],
+[
+"we are out of bread",
+[
+"missed bread"
+]
+],
+[
+"milk is out of stock",
+[
+"missed milk"
+]
+],
+[
+"ब्रेड नहीं है",
+[
+"missed bread"
+]
+],
+[
+"tulsi nahi hai",
+[
+"missed Tulsi"
+]
+],
+[
+"customer ne dhoop batti maangi",
+[
+"missed Dhoop Batti"
+]
+],
+[
+"butterr nhi hai",
+[
+"missed butter"
+]
+],
+[
+"bhaiya doodh hai?",
+[]
+],
+[
+"do you have brown bread",
+[]
+],
+[
+"doodh ka rate kya hai",
+[]
+],
+[
+"kal doodh mangwana hai",
+[]
+],
+[
+"good morning bhaiya",
+[]
+],
+[
+"thank you",
+[]
+],
+[
+"ek packet dedo",
+[]
+],
+[
+"bread hai",
+[]
+],
+[
+"doodh aur bread abhi nahi chahiye",
+[]
+],
+[
+"abhi nahi bhaiya baad mein lenge",
+[]
+],
+[
+"bread mat do",
+[]
+],
+[
+"rehne do",
+[]
+],
+[
+"nahi nahi bread nahi chahiye",
+[]
+],
+[
+"dukan band hai",
+[]
+],
+[
+"suresh ko 200 udhaar",
+[
+"udhaar Suresh 200"
+]
+],
+[
+"suresh ne 200 udhaar liya",
+[
+"udhaar Suresh 200"
+]
+],
+[
+"udhaar mein suresh 200",
+[
+"udhaar Suresh 200"
+]
+],
+[
+"ramesh ne 100 wapas kiye",
+[
+"settle Ramesh 100"
+]
+],
+[
+"suresh ne pura udhaar chuka diya",
+[
+"settle Suresh all"
+]
+],
+[
+"mohan ne 50 rupaye diye",
+[
+"settle Mohan 50"
+]
+],
+[
+"sharma ji ko doodh udhaar de do",
+[
+"udhaar Sharma 30"
+]
+],
+[
+"kamla ko 2 bread 1 butter udhaar",
+[
+"udhaar Kamla ?"
+]
+],
+[
+"ramesh ne 2 bread aur 1 butter liya 90 hue aur 40 diye",
+[
+"sale breadx2+butterx1 90",
+"udhaar Ramesh 50"
+]
+],
+[
+"रमेश ने 3 दूध 1 दही लिया 120 हुए 50 दिए बाकी उधार",
+[
+"sale milkx3+curdx1 120",
+"udhaar रमेश 70"
+]
+],
+[
+"ramesh ne 3 doodh aur 1 dahi liya, 120 hue, 50 diye, baaki udhaar",
+[
+"sale milkx3+curdx1 120",
+"udhaar Ramesh 70"
+]
+],
+[
+"रमेश को 150 उधार",
+[
+"udhaar रमेश 150"
+]
+],
+[
+"रमेश ने 50 चुकाए",
+[
+"settle रमेश 50"
+]
+],
+[
+"teen doodh do dahi ek butter total 250",
+[
+"sale milkx3+curdx2+butterx1 250"
+]
+],
+[
+"2 milk 1 curd 120 total",
+[
+"sale milkx2+curdx1 120"
+]
+],
+[
+"bread aur doodh dono 70",
+[
+"sale breadx1+milkx1 70"
+]
+],
+[
+"ek bread ek butter ek dahi 150 hue",
+[
+"sale breadx1+butterx1+curdx1 150"
+]
+],
+[
+"2 bread aur 3 biscuit milakar 100 rupees",
+[
+"sale breadx2+biscuitx3 100"
+]
+],
+[
+"3 doodh aur 1 dahi liya 120 hue",
+[
+"sale milkx3+curdx1 120"
+]
+],
+[
+"doodh 60 nahi 50",
+[
+"sale milk 1 50"
+]
+],
+[
+"milk 30 sorry 35",
+[
+"sale milk 1 35"
+]
+],
+[
+"bread 40 nahi 45 rupees",
+[
+"sale bread 1 45"
+]
+],
+[
+"doodh 60",
+[
+"sale milk 1 60"
+]
+],
+[
+"2 doodh 120",
+[
+"sale milk 2 120"
+]
+],
+[
+"ek bread 40 rupaye",
+[
+"sale bread 1 40"
+]
+],
+[
+"teen biscuit 30 rupees",
+[
+"sale biscuit 3 30"
+]
+],
+[
+"2 packet maggi 28 rupees",
+[
+"sale maggi 2 28"
+]
+],
+[
+"5 rupees ki chai",
+[
+"sale tea 1 5"
+]
+],
+[
+"2 tulsi 20 rupaye",
+[
+"sale Tulsi 2 20"
+]
+],
+[
+"2 kilo aloo 30 rupaye kilo",
+[
+"sale potato 2 60"
+]
+],
+[
+"dedh kilo pyaaz 45 rupaye",
+[
+"sale onion 1.5 45"
+]
+],
+[
+"200 gram paneer 80 rupaye",
+[
+"sale paneer 0.2 80"
+]
+],
+[
+"ek darjan anda 72 rupaye",
+[
+"sale eggs 12 72"
+]
+],
+[
+"aadha litre doodh 30 rupaye",
+[
+"sale milk 0.5 30"
+]
+],
+[
+"ek kilo chini 45 rupaye",
+[
+"sale sugar 1 45"
+]
+],
+[
+"pachas rupaye ka doodh aur bees ka dahi",
+[
+"sale milk 1 50",
+"sale curd 1 20"
+]
+],
+[
+"do kilo chini aur ek kilo atta",
+[
+"sale sugar 2 ?",
+"sale aata 1 ?"
+]
+],
+[
+"ek maggi 14 rupaye aur do maggi 28 rupaye",
+[
+"sale maggi 1 14",
+"sale maggi 2 28"
+]
+],
+[
+"ek bread 40, ek butter 55, ek dahi 25",
+[
+"sale bread 1 40",
+"sale butter 1 55",
+"sale curd 1 25"
+]
+],
+[
+"2 doodh 60 rupees ke",
+[
+"sale milk 2 60"
+]
+],
+[
+"2 doodh 30 ka",
+[
+"sale milk 2 60"
+]
+],
+[
+"do doodh tees ka",
+[
+"sale milk 2 60"
+]
+],
+[
+"paanch sau ka aata",
+[
+"sale aata 1 500"
+]
+],
+[
+"bhaiya 2 doodh dedo",
+[
+"sale milk 2 60"
+]
+],
+[
+"3 tamatar 20 rupaye",
+[
+"sale tomato 3 20"
+]
+],
+[
+"aaj 5 bread bike",
+[
+"sale bread 5 200"
+]
+],
+[
+"bhaiya aaj doodh bahut bika 10 packet 600 rupees",
+[
+"sale milk 10 600"
+]
+],
+[
+"ok give me 2 milk",
+[
+"sale milk 2 60"
+]
+],
+[
+"I sold 3 milk and 2 bread",
+[
+"sale milk 3 90",
+"sale bread 2 80"
+]
+],
+[
+"2 पैकेट दूध 120 रुपये",
+[
+"sale milk 2 120"
+]
+],
+[
+"दूध 60 और बटर 200",
+[
+"sale milk 1 60",
+"sale butter 1 200"
+]
+],
+[
+"bhiaya 2 doodh dedo",
+[
+"sale milk 2 60"
+]
+],
+[
+"doodhh 60",
+[
+"sale milk 1 60"
+]
+],
+[
+"bhayya ek bread dedo",
+[
+"sale bread 1 40"
+]
+],
+[
+"chaiye 2 bread",
+[
+"sale bread 2 80"
+]
+],
+[
+"last wali entry hata do",
+[
+"undo"
+]
+],
+[
+"bread 40 butter 55 total 95",
+[
+"sale bread 1 40",
+"sale butter 1 55"
+]
+],
+[
+"ramesh kumar ko 200 udhaar",
+[
+"udhaar Ramesh Kumar 200"
+]
+],
+[
+"customer ne 3 baar brown bread poochha",
+[
+"missed brown_bread",
+"missed brown_bread",
+"missed brown_bread"
+]
+],
+[
+"do packet doodh dedo ek packet 70 rupees ka hai",
+[
+"sale milk 2 140"
+]
+],
+[
+"do packet doodh dedo, ek packet 70 rupees ka hai",
+[
+"sale milk 2 140"
+]
+],
+[
+"teen bread dedo ek bread 40 ka hai",
+[
+"sale bread 3 120"
+]
+],
+[
+"2 packet maggi dena ek packet 14 rupaye ka hai",
+[
+"sale maggi 2 28"
+]
+],
+[
+"ek kilo chini dedo 45 rupaye kilo ka hai",
+[
+"sale sugar 1 45"
+]
+],
+[
+"do kilo aata dedo 40 rupaye kilo ka hai",
+[
+"sale aata 2 80"
+]
+],
+[
+"teen packet biscuit dedo ek packet 10 ka hai",
+[
+"sale biscuit 3 30"
+]
+],
+[
+"ek bread dedo 40 rupaye",
+[
+"sale bread 1 40"
+]
+],
+[
+"bhaiya doodh dedo 2 packet 60 rupaye",
+[
+"sale milk 2 60"
+]
+],
+[
+"4 dahi dena ek dahi 25 rupaye ka hai",
+[
+"sale curd 4 100"
+]
+],
+[
+"2 packet paneer dedo ek packet 90 rupaye ka hai",
+[
+"sale paneer 2 180"
+]
+],
+[
+"5 biscuit dedo ek 10 ka hai",
+[
+"sale biscuit 5 50"
+]
+],
+[
+"bhaiya doodh dedo",
+[
+"sale milk 1 30"
+]
+],
+[
+"2 doodh 1 dahi 100 rupees",
+[
+"sale milkx2+curdx1 100"
+]
+],
+[
+"ek bread aur ek butter 100 rupees",
+[
+"sale breadx1+butterx1 100"
+]
+],
+[
+"3 doodh 1 dahi 120",
+[
+"sale milkx3+curdx1 120"
+]
+],
+[
+"do packet doodh aur ek bread dedo ek packet doodh 70 ka hai bread 40 ka hai",
+[
+"sale milk 2 140",
+"sale bread 1 40"
+]
+],
+[
+"ek packet doodh dedo aur ek bread dedo",
+[
+"sale milk 1 30",
+"sale bread 1 40"
+]
+],
+[
+"bhaiya 3 anda dedo ek anda 6 rupaye ka hai",
+[
+"sale eggs 3 18"
+]
+],
+[
+"ek darjan anda dedo 6 rupaye ka ek",
+[
+"sale eggs 12 72"
+]
+],
+[
+"2 kilo aloo dedo 30 rupaye kilo ka hai",
+[
+"sale potato 2 60"
+]
+],
+[
+"aadha kilo tamatar dedo 40 rupaye kilo",
+[
+"sale tomato 0.5 20"
+]
+],
+[
+"do sabun dedo 25 ka hai ek",
+[
+"sale soap 2 50"
+]
+],
+[
+"ek shampoo dedo 5 rupaye wala",
+[
+"sale shampoo 1 5"
+]
+],
+[
+"chai patti ek packet dedo 10 rupaye",
+[
+"sale tea 1 10"
+]
+],
+[
+"bhaiya 2 packet chips dedo 10 ka hai",
+[
+"sale chips 2 20"
+]
+],
+[
+"3 maggi dedo 14 ki hai ek maggi",
+[
+"sale maggi 3 42"
+]
+],
+[
+"ek litre tel dedo 150 rupaye litre ka hai",
+[
+"sale oil 1 150"
+]
+],
+[
+"do litre doodh dedo 56 rupaye litre",
+[
+"sale milk 2 112"
+]
+],
+[
+"panch kilo chawal dedo 45 rupaye kilo ka hai",
+[
+"sale rice 5 225"
+]
+],
+[
+"1 kilo dal dedo 120 ka hai",
+[
+"sale dal 1 120"
+]
+],
+[
+"2 dal 240 rupaye",
+[
+"sale dal 2 240"
+]
+],
+[
+"ek kilo cheeni 45 rupaye ke",
+[
+"sale sugar 1 45"
+]
+],
+[
+"bhaiya 6 rupaye ka namak dedo",
+[
+"sale salt 1 6"
+]
+],
+[
+"10 rupaye ka maggi",
+[
+"sale maggi 1 10"
+]
+],
+[
+"maggi 3 packet 42 rupaye",
+[
+"sale maggi 3 42"
+]
+],
+[
+"kurkure 2 packet 20 rupaye ke",
+[
+"sale kurkure 2 20"
+]
+],
+[
+"amul butter ek 55 ka",
+[
+"sale butter 1 55"
+]
+],
+[
+"bhaiya ek packet parle g dedo",
+[
+"sale biscuit 1 ?"
+]
+],
+[
+"ek ice cream 30 rupaye",
+[
+"sale icecream 1 30"
+]
+],
+[
+"2 kulfi 40 rupaye",
+[
+"sale icecream 2 40"
+]
+],
+[
+"ek cold drink 40 rupaye",
+[
+"sale colddrink 1 40"
+]
+],
+[
+"do pepsi dedo ek 20 ki hai",
+[
+"sale colddrink 2 40"
+]
+],
+[
+"tatti? kuch nahi",
+[]
+],
+[
+"sabzi wala aaya tha",
+[]
+],
+[
+"rupaye nahi hai",
+[]
+],
+[
+"Bhaiya doodh hai, han hai, kitne ka hai, 56rupees ka hai ek packet , do packet dedo aur aapke paas dahi hai , nhi hai , aur bread han bread hai 50 rupees ki hai 2 packet dedo toh insab ka kitna hua total , 212 rupees",
+[
+"sale milk 2 112",
+"missed curd",
+"sale bread 2 100"
+]
+],
+[
+"bhaiya doodh hai han hai kitne ka hai 56rupees ka hai ek packet do packet dedo aur aapke paas dahi hai nhi hai aur bread han bread hai 50 rupees ki hai 2 packet dedo toh insab ka kitna hua total 212 rupees",
+[
+"sale milk 2 112",
+"missed curd",
+"sale bread 2 100"
+]
+],
+[
+"भैया दूध है, हां है, कितने का है, 56 रुपये का है एक पैकेट, दो पैकेट दे दो और आपके पास दही है, नहीं है, और ब्रेड हां ब्रेड है 50 रुपये की है 2 पैकेट दे दो तो इन सब का कितना हुआ टोटल, 212 रुपये",
+[
+"sale milk 2 112",
+"missed curd",
+"sale bread 2 100"
+]
+],
+[
+"Bhaiya doodh hai, han hai, kitne ka hai, 56rupees ka hai ek packet , do packet dedo",
+[
+"sale milk 2 112"
+]
+],
+[
+"Bhaiya doodh hai ? han hai , tis rupay ka ek packet hai",
+[]
+],
+[
+"bhaiya doodh hai han hai tees rupaye ka ek packet hai teen packet dedo",
+[
+"sale milk 3 90"
+]
+],
+[
+"bhaiya maggi hai, han hai, kitne ki hai, chaudah rupaye ki hai, paanch packet dedo, aur biscuit hai, haan hai, das rupaye ka hai, teen dedo, kitna hua",
+[
+"sale maggi 5 70",
+"sale biscuit 3 30"
+]
+],
+[
+"ek packet doodh dedo , do bread dedo , ek butter bhi dedo , sab ka kitna hua",
+[
+"sale milk 1 30",
+"sale bread 2 80",
+"sale butter 1 ?"
+]
+],
+[
+"bhaiya paneer hai? han hai. kitne ka hai? assi rupaye ka hai aadha kilo. aadha kilo dedo",
+[
+"sale paneer 0.5 40"
+]
+],
+[
+"bhaiya butter hai? nahi hai. dahi hai? nahi hai. paneer hai? han hai",
+[
+"missed butter",
+"missed curd"
+]
+],
+[
+"ek kilo cheeni 45 rupaye kilo dedo aur aadha kilo atta 40 rupaye kilo ka",
+[
+"sale sugar 1 45",
+"sale aata 0.5 20"
+]
+],
+[
+"do you have milk? yes. it is 56 rupees per packet. give me two packets",
+[
+"sale milk 2 112"
+]
+],
+[
+"bhaiya namak hai? han hai. kitne ka hai? bees rupaye ka hai. aur chini hai? nahi hai. toh bas do namak dedo",
+[
+"missed sugar",
+"sale salt 2 40"
+]
+],
+[
+"bhaiya ek kilo aata dedo aur do kilo chawal bhi dedo chawal pachpan rupaye kilo hai aur aata chalis rupaye kilo",
+[
+"sale aata 1 40",
+"sale rice 2 110"
+]
+],
+[
+"ramesh ne teen doodh aur do bread liya total 170 hue 100 diye baaki udhaar",
+[
+"sale milkx3+breadx2 170",
+"udhaar Ramesh 70"
+]
+],
+[
+"ek bread dedo, bread ka rate? 40 rupaye, aur ek butter dedo, butter 55 ka hai, kitna hua? 95 hue",
+[
+"sale bread 1 40",
+"sale butter 1 55"
+]
+],
+[
+"56rupees ka doodh",
+[
+"sale milk 1 56"
+]
+],
+[
+"do packet doodh 56rs ka",
+[
+"sale milk 2 56"
+]
+],
+[
+"rs50 ka bread",
+[
+"sale bread 1 50"
+]
+],
+[
+"tees rupaye ka namak",
+[
+"sale salt 1 30"
+]
+],
+[
+"tis rupaye ka namak",
+[
+"sale salt 1 30"
+]
+],
+[
+"tees rupay ka namak",
+[
+"sale salt 1 30"
+]
+],
+[
+"pachchis rupaye ka namak",
+[
+"sale salt 1 25"
+]
+],
+[
+"pacchis rupaye ka namak",
+[
+"sale salt 1 25"
+]
+],
+[
+"chaalis rupaye ka tel",
+[
+"sale oil 1 40"
+]
+],
+[
+"chalis rupaye ka tel",
+[
+"sale oil 1 40"
+]
+],
+[
+"paintalis rupaye ka tel",
+[
+"sale oil 1 45"
+]
+],
+[
+"pentalis rupaye ka tel",
+[
+"sale oil 1 45"
+]
+],
+[
+"unchas rupaye ka tel",
+[
+"sale oil 1 49"
+]
+],
+[
+"tirpan rupaye ka tel",
+[
+"sale oil 1 53"
+]
+],
+[
+"ikyavan rupaye ka tel",
+[
+"sale oil 1 51"
+]
+],
+[
+"ek sau chaubis rupaye ka tel",
+[
+"sale oil 1 124"
+]
+],
+[
+"ek sau pachas rupay ka ghee",
+[
+"sale ghee 1 150"
+]
+],
+[
+"dedh sau rupaye ka ghee",
+[
+"sale ghee 1 150"
+]
+],
+[
+"dhai sau rupaye ka aata",
+[
+"sale aata 1 250"
+]
+],
+[
+"do sau chhappan rupaye ka sabun",
+[
+"sale soap 1 256"
+]
+],
+[
+"sawa do sau ka paneer",
+[
+"sale paneer 1 225"
+]
+],
+[
+"paune do sau ka ghee",
+[
+"sale ghee 1 175"
+]
+],
+[
+"teen sau bees rupaye ka tel",
+[
+"sale oil 1 320"
+]
+],
+[
+"ek hazaar do sau pachas rupaye ka saman",
+[
+"sale Saman 1 1250"
+]
+],
+[
+"बावन रुपये का तेल",
+[
+"sale oil 1 52"
+]
+],
+[
+"एक सौ पच्चीस रुपये का घी",
+[
+"sale ghee 1 125"
+]
+],
+[
+"ढाई सौ रुपये का आटा",
+[
+"sale aata 1 250"
+]
+],
+[
+"सवा दो सौ रुपये का पनीर",
+[
+"sale paneer 1 225"
+]
+],
+[
+"two hundred fifty rupees ka ghee",
+[
+"sale ghee 1 250"
+]
+],
+[
+"one hundred twenty five rupees ka tel",
+[
+"sale oil 1 125"
+]
+],
+[
+"दो पैकेट दूध दे दो साठ रुपये",
+[
+"sale milk 2 60"
+]
+],
+[
+"आधा किलो चीनी दे दो, 25 रुपये की",
+[
+"sale sugar 0.5 25"
+]
+],
+[
+"रमेश जी को 150 रुपए उधार दिया",
+[
+"udhaar रमेश 150"
+]
+],
+[
+"शर्मा जी ने 100 रुपये जमा किए",
+[
+"settle शर्मा 100"
+]
+],
+[
+"पापड़ 20 रुपये",
+[
+"sale papad 1 20"
+]
+],
+[
+"चीनी खत्म हो गई",
+[
+"missed sugar"
+]
+],
+[
+"ग्राहक ने पनीर मांगा था",
+[
+"missed paneer"
+]
+],
+[
+"तीन दूध एक दही लिया 120 हुए",
+[
+"sale milkx3+curdx1 120"
+]
+],
+[
+"दूध नइखे",
+[
+"missed milk"
+]
+],
+[
+"भैया दूध कोनी",
+[
+"missed milk"
+]
+],
+[
+"doodh naikhe",
+[
+"missed milk"
+]
+],
+[
+"छोड़ दो दूध",
+[]
+],
+[
+"दो दर्जन अंडे 140 रुपये",
+[
+"sale eggs 24 140"
+]
+]
+]
